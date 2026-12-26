@@ -1,0 +1,21 @@
+{
+  "name": "medinear",
+  "version": "1.0.0",
+  "description": "MediNear — Smart Local Pharmacy Finder & Medicine Availability Platform",
+  "main": "server.py",
+  "scripts": {
+    "start": "node run.js server.py",
+    "dev": "node run.js server.py",
+    "ev": "node run.js server.py",
+    "serve": "node run.js server.py",
+    "test": "node run.js run_tests.py"
+  },
+  "keywords": [
+    "pharmacy",
+    "medicine",
+    "health",
+    "medinear"
+  ],
+  "author": "MediNear Team",
+  "license": "ISC"
+}
